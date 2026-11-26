@@ -1,0 +1,268 @@
+/* ==========================================================================
+   AFRICANA — Responsive Breakpoints
+   ========================================================================== */
+
+/* Medium Desktop / Tablet Landscape */
+@media (max-width: 1100px) {
+  .dishes-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2.25rem 1.75rem;
+  }
+
+  .nav-list {
+    gap: 1.25rem;
+  }
+}
+
+/* Tablet & Mobile Navigation Breakpoint */
+@media (max-width: 900px) {
+  .nav-toggle {
+    display: flex;
+  }
+
+  .site-nav {
+    position: fixed;
+    top: 4.75rem;
+    left: 0;
+    right: 0;
+    background-color: var(--color-cream);
+    border-bottom: 1px solid var(--color-border);
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.25rem;
+    padding: 1.75rem var(--gutter) 2rem;
+    transform: translateY(-120%);
+    opacity: 0;
+    visibility: hidden;
+    transition: transform 220ms ease, opacity 220ms ease, visibility 220ms ease;
+    z-index: 95;
+  }
+
+  .site-nav.is-open {
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .nav-list {
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    gap: 0.9rem;
+  }
+
+  .nav-link {
+    display: block;
+    width: 100%;
+    padding-block: 0.35rem;
+    font-size: 1.0625rem;
+  }
+
+  .nav-cta {
+    width: 100%;
+    padding: 0.85rem 1.5rem;
+  }
+
+  .nav-toggle[aria-expanded="true"] .nav-toggle-bar:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+
+  .nav-toggle[aria-expanded="true"] .nav-toggle-bar:nth-child(2) {
+    opacity: 0;
+  }
+
+  .nav-toggle[aria-expanded="true"] .nav-toggle-bar:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+
+  .intro-grid,
+  .pastries-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pastries-media {
+    order: 2;
+  }
+
+  .pastries-copy {
+    order: 1;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Mobile Portrait */
+@media (max-width: 600px) {
+  .hero {
+    min-height: 84svh;
+    align-items: flex-end;
+  }
+
+  .hero-bg {
+    object-position: center 35%;
+  }
+
+  .hero-overlay {
+    background: linear-gradient(
+      180deg,
+      rgba(48, 43, 38, 0.28) 0%,
+      rgba(48, 43, 38, 0.68) 48%,
+      rgba(48, 43, 38, 0.88) 100%
+    );
+  }
+
+  .hero-content {
+    padding-block: 3rem 3.25rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .section-header-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+
+  .dishes-grid {
+    grid-template-columns: 1fr;
+    gap: 2.25rem;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+
+/* Menu Page Responsive Rules */
+@media (max-width: 900px) {
+  .menu-category-layout {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .menu-category-aside {
+    position: static;
+  }
+
+  .menu-category-photo {
+    max-width: 480px;
+  }
+}
+
+@media (max-width: 600px) {
+  .menu-filter-bar {
+    position: static;
+  }
+
+  .menu-filters {
+    gap: 0.5rem;
+  }
+
+  .filter-btn {
+    padding: 0.5rem 0.85rem;
+    font-size: 0.8125rem;
+  }
+
+  .menu-item {
+    gap: 1rem;
+    padding-block: 1rem;
+  }
+
+  .menu-item-name {
+    font-size: 1.0875rem;
+  }
+
+  .menu-item-price {
+    font-size: 0.9875rem;
+  }
+}
+
+
+/* About, Gallery, Reservations & Contact Responsive Rules */
+@media (max-width: 900px) {
+  .editorial-split,
+  .reservation-layout,
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 2.25rem;
+  }
+
+  .editorial-split-reverse .editorial-media {
+    order: 2;
+  }
+
+  .editorial-split-reverse .editorial-copy {
+    order: 1;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .form-row-two,
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-submit-btn,
+  .whatsapp-actions .btn,
+  .contact-quick-links .btn {
+    width: 100%;
+  }
+
+  .lightbox-stage {
+    grid-template-columns: 1fr;
+  }
+
+  .lightbox-nav {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .lightbox-prev,
+  .lightbox-next {
+    position: fixed;
+    bottom: 1.25rem;
+  }
+
+  .lightbox-prev {
+    left: 1.5rem;
+  }
+
+  .lightbox-next {
+    right: 1.5rem;
+  }
+}
+
+
+/* Brand Wordmark Mobile Scaling */
+@media (max-width: 600px) {
+  .brand-wordmark-name {
+    font-size: 1.25rem;
+    letter-spacing: 0.18em;
+  }
+
+  .brand-wordmark-tagline {
+    font-size: 0.5625rem;
+    letter-spacing: 0.21em;
+  }
+}

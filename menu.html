@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Menu — AFRICANA Contemporary Nigerian Restaurant</title>
+  <meta name="description" content="Explore Africana’s full menu of Nigerian rice dishes, traditional soups and swallow, grills, small chops, freshly baked pastries and drinks.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-wordmark brand-logo" aria-label="Africana — A Taste of Home">
+        <span class="brand-wordmark-name">AFRICANA</span>
+        <span class="brand-wordmark-tagline">A TASTE OF HOME</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="menu.html" class="nav-link is-active" aria-current="page">Menu</a></li>
+          <li><a href="about.html" class="nav-link">Our Story</a></li>
+          <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+          <li><a href="reservations.html" class="nav-link">Reservations</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="menu.html" class="btn btn-primary nav-cta">View Our Menu</a>
+      </nav>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="site-nav"
+        aria-label="Open navigation menu"
+      >
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Menu Introduction -->
+    <section class="page-intro" aria-labelledby="menu-heading">
+      <div class="container page-intro-inner">
+        <p class="section-eyebrow">FROM THE KITCHEN and BAKERY</p>
+        <h1 id="menu-heading" class="page-title">Our Menu</h1>
+        <p class="page-intro-text">
+          Explore the flavours of Nigeria, from comforting traditional favourites to freshly prepared
+          pastries and delicious small chops. There’s something for every craving.
+        </p>
+      </div>
+    </section>
+
+    <!-- Menu Category Navigation -->
+    <div class="menu-filter-bar">
+      <div class="container">
+        <nav class="menu-filters" aria-label="Menu Categories">
+          <button type="button" class="filter-btn is-active" data-category="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-btn" data-category="rice-mains" aria-pressed="false">Rice and Main Meals</button>
+          <button type="button" class="filter-btn" data-category="soups-swallow" aria-pressed="false">Soups and Swallow</button>
+          <button type="button" class="filter-btn" data-category="grills-chops" aria-pressed="false">Grills and Small Chops</button>
+          <button type="button" class="filter-btn" data-category="pastries-bakery" aria-pressed="false">Pastries and Bakery</button>
+          <button type="button" class="filter-btn" data-category="drinks" aria-pressed="false">Drinks</button>
+        </nav>
+        <p class="sr-only" id="menu-filter-status" aria-live="polite">Showing all menu categories.</p>
+      </div>
+    </div>
+
+    <!-- Menu Listings -->
+    <div class="menu-listings" id="menu-listings">
+      <!-- 1. Rice & Main Meals -->
+      <section class="menu-category" data-category="rice-mains" aria-labelledby="cat-rice-mains">
+        <div class="container menu-category-layout">
+          <div class="menu-category-aside">
+            <figure class="menu-category-photo">
+              <img
+                src="assets/images/dish-jollof.jpg"
+                alt="Smoky Nigerian Jollof rice served with char-grilled chicken and golden fried plantain"
+                width="1000"
+                height="750"
+                loading="lazy"
+              >
+            </figure>
+            <p class="section-eyebrow">SIGNATURE MAINS</p>
+            <h2 id="cat-rice-mains" class="menu-category-title">Rice and Main Meals</h2>
+            <p class="menu-category-desc">
+              Slow-simmered sauces, aromatic spices and classic Nigerian rice dishes cooked fresh every day.
+            </p>
+          </div>
+
+          <ul class="menu-items-list">
+            <li class="menu-item">
+              <div class="menu-item-info">
+                <h3 class="menu-item-name">Jollof Rice and Grilled Chicken</h3>
+                <p class="menu-item-desc">Smoky tomato-pepper party rice served with char-grilled spiced chicken and sweet fried plantain.</p>
+              </div>
+              <span class="menu-item-price">&#8358;5,500</span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item-info">
+                <h3 class="menu-item-name">Nigerian Fried Rice and Turkey</h3>
+                <p class="menu-item-desc">Fragrant seasoned rice tossed with crisp vegetables and served with golden roasted turkey.</p>
+              </div>
+              <span class="menu-item-price">&#8358;7,000</span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item-info">
+                <h3 class="menu-item-name">Ofada Rice and Ayamase Sauce</h3>
+                <p class="menu-item-desc">Aromatic unpolished local rice paired with rich green pepper sauce, assorted beef and boiled egg.</p>
+              </div>
+              <span class="menu-item-price">&#8358;6,500</span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item-info">
+                <h3 class="menu-item-name">Coconut Rice and Grilled Fish</h3>
+                <p class="menu-item-desc">Creamy coconut-infused rice served alongside herb-marinated whole grilled fish.</p>
+              </div>
+              <span class="menu-item-price">&#8358;8,500</span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item-info">
+                <h3 class="menu-item-name">White Rice and Stew</h3>
+                <p class="menu-item-desc">Steamed long-grain rice served with slow-cooked Nigerian tomato-pepper stew.</p>
+              </div>
+              <span class="menu-item-price">&#8358;4,500</span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item-info">
+                <h3 class="menu-item-name">Beans and Plantain</h3>
+                <p class="menu-item-desc">Rich honey beans stewed in palm oil and spices, paired with sweet caramelised fried plantain.</p>
+              </div>
+              <span class="menu-item-price">&#8358;4,000</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 2. Soups & Swallow -->
+      <section class="menu-category" data-category="soups-swallow" aria-labelledby="cat-soups-swallow">
+        <div class="container menu-category-layout">
+          <div class="menu-category-aside">
+            <figure class="menu-category-photo">
+              <img
+                src="assets/images/dish-egusi.jpg"
+                alt="Rich Nigerian Egusi melon-seed soup with leafy greens alongside smooth pounded yam"
+                width="1000"
+                height="750"
+                loading="lazy"
+              >
+            </figure>
+            <p class="section-eyebrow">TRADITIONAL COMFORT</p>
+            <h2 id="cat-soups-swallow" class="menu-category-title">Soups and Swallow</h2>
+            <p class="menu-category-desc">
+              Hearty, slow-simmered Nigerian soups paired with smooth, freshly prepared swallow.
+            </p>
+          </div>
+
+          <ul class="menu-items-list">
+            <li class="menu-item">
+              <div class="menu-item-info">
+                <h3 class="menu-item-name">Egusi Soup and Pounded Yam</h3>
+                <p class="menu-item-desc">Melon-seed soup simmered with leafy greens and slow-cooked beef, served with smooth pounded yam.</p>
+              </div>
+              <span class="menu-item-price">&#8358;7,500</span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item-info">
+                <h3 class="menu-item-name">Efo Riro and Amala</h3>
+                <p class="menu-item-desc">Rich Yoruba-style vegetable soup cooked with locust beans and assorted meats, paired with amala.</p>
+              </div>
+              <span class="menu-item-price">&#8358;7,000</span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item-info">
+                <h3 class="menu-item-name">Ogbono Soup and Eba</h3>
+                <p class="menu-item-desc">Velvety wild mango-seed soup with tender beef and greens, served alongside warm garri eba.</p>
+              </div>
+              <span class="menu-item-price">&#8358;6,000</span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item-info">
+                <h3 class="menu-item-name">Oha Soup and Fufu</h3>
+                <p class="menu-item-desc">Traditional Eastern Nigerian soup thickened with cocoyam and fragrant oha leaves, paired with fufu.</p>
+              </div>
+              <span class="menu-item-price">&#8358;7,500</span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item-info">
+                <h3 class="menu-item-name">Afang Soup and Pounded Yam</h3>
+                <p class="menu-item-desc">Deeply flavourful waterleaf and afang leaf soup cooked with periwinkle and beef, with pounded yam.</p>
+              </div>
+              <span class="menu-item-price">&#8358;8,000</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 3. Grills & Small Chops -->
+      <section class="menu-category" data-category="grills-chops" aria-labelledby="cat-grills-chops">
+        <div class="container menu-category-layout">
+          <div class="menu-category-aside">
+            <figure class="menu-category-photo">
+              <img
+                src="assets/images/category-grills.jpg"
+                alt="Spiced Nigerian beef suya garnished with sliced onions and yaji pepper"
+                width="1000"
+                height="750"
+                loading="lazy"
+              >
+            </figure>
+            <p class="section-eyebrow">CHARGRILL and BITES</p>
+            <h2 id="cat-grills-chops" class="menu-category-title">Grills and Small Chops</h2>
+            <p class="menu-category-desc">
+              Flame-grilled meats dusted with house suya spice and crispy small chops made for sharing.
+            </p>
+          </div>
+
+          <ul class="menu-items-list">
+            <li class="menu-item">
+              <div class="menu-item-info">
+                <h3 class="menu-item-name">Beef Suya</h3>
+                <p class="menu-item-desc">Char-grilled spiced beef strips coated in roasted peanut yaji, served with fresh onions.</p>
+              </div>
+              <span class="menu-item-price">&#8358;5,000</span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item-info">
+                <h3 class="menu-item-name">Grilled Chicken</h3>
+                <p class="menu-item-desc">Marinated chicken quarters flame-grilled until smoky and tender, finished with herb glaze.</p>
+              </div>
+              <span class="menu-item-price">&#8358;5,500</span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item-info">
+                <h3 class="menu-item-name">Peppered Turkey</h3>
+                <p class="menu-item-desc">Crisp roasted turkey pieces tossed in a rich, aromatic Scotch bonnet pepper sauce.</p>
+              </div>
+              <span class="menu-item-price">&#8358;7,000</span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item-info">
+                <h3 class="menu-item-name">Asun</h3>
+                <p class="menu-item-desc">Smoky grilled goat meat sautéed with sweet bell peppers, onions and fiery peppered seasoning.</p>
+              </div>
+              <span class="menu-item-price">&#8358;6,000</span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item-info">
+                <h3 class="menu-item-name">Small Chops Platter</h3>
+                <p class="menu-item-desc">A sharing selection of crispy samosas, spring rolls, golden puff-puff and spiced gizzard.</p>
+              </div>
+              <span class="menu-item-price">&#8358;5,000</span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item-info">
+                <h3 class="menu-item-name">Grilled Fish</h3>
+                <p class="menu-item-desc">Whole seasoned croaker grilled over open flame with peppers, onions and lime.</p>
+              </div>
+              <span class="menu-item-price">&#8358;9,000</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 4. Pastries & Bakery -->
+      <section class="menu-category menu-category-bakery" data-category="pastries-bakery" aria-labelledby="cat-pastries-bakery">
+        <div class="container menu-category-layout">
+          <div class="menu-category-aside">
+            <figure class="menu-category-photo">
+              <img
+                src="assets/images/pastries-bakery.jpg"
+                alt="Freshly baked Nigerian meat pies, flaky sausage rolls and warm golden puff-puff"
+                width="1200"
+                height="900"
+                loading="lazy"
+              >
+            </figure>
+            <p class="section-eyebrow">FROM THE BAKERY</p>
+            <h2 id="cat-pastries-bakery" class="menu-category-title">Pastries and Bakery</h2>
+            <p class="menu-category-desc">
+              Golden, flaky pastries and warm sweet treats baked fresh throughout the day.
+            </p>
+          </div>
+
+          <ul class="menu-items-list">
+            <li class="menu-item">
+              <div class="menu-item-info">
+                <h3 class="menu-item-name">Nigerian Meat Pie</h3>
+                <p class="menu-item-desc">Buttery shortcrust pastry filled with seasoned minced beef, diced potatoes and carrots.</p>
+              </div>
+              <span class="menu-item-price">&#8358;1,500</span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item-info">
+                <h3 class="menu-item-name">Sausage Roll</h3>
+                <p class="menu-item-desc">Flaky golden pastry wrapped around herb-seasoned sausage filling.</p>
+              </div>
+              <span class="menu-item-price">&#8358;1,000</span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item-info">
+                <h3 class="menu-item-name">Puff-Puff (6 pieces)</h3>
+                <p class="menu-item-desc">Soft, pillowy fried dough balls lightly scented with nutmeg and served warm.</p>
+              </div>
+              <span class="menu-item-price">&#8358;1,200</span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item-info">
+                <h3 class="menu-item-name">Chicken Pie</h3>
+                <p class="menu-item-desc">Crisp golden crust stuffed with creamy, herb-seasoned shredded chicken and vegetables.</p>
+              </div>
+              <span class="menu-item-price">&#8358;2,000</span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item-info">
+                <h3 class="menu-item-name">Doughnut</h3>
+                <p class="menu-item-desc">Light, fluffy bakery-style doughnut finished with a delicate sugar glaze.</p>
+              </div>
+              <span class="menu-item-price">&#8358;1,500</span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item-info">
+                <h3 class="menu-item-name">Chin Chin Pack</h3>
+                <p class="menu-item-desc">Crunchy, lightly sweetened fried pastry bites with a hint of nutmeg, packed to share.</p>
+              </div>
+              <span class="menu-item-price">&#8358;2,000</span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item-info">
+                <h3 class="menu-item-name">Cupcake</h3>
+                <p class="menu-item-desc">Moist, freshly baked sponge cupcake topped with smooth buttercream swirl.</p>
+              </div>
+              <span class="menu-item-price">&#8358;1,500</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 5. Drinks -->
+      <section class="menu-category" data-category="drinks" aria-labelledby="cat-drinks">
+        <div class="container menu-category-layout">
+          <div class="menu-category-aside">
+            <figure class="menu-category-photo">
+              <img
+                src="assets/images/category-drinks.jpg"
+                alt="Chilled glass of red fruit punch with citrus garnish over ice"
+                width="960"
+                height="640"
+                loading="lazy"
+              >
+            </figure>
+            <p class="section-eyebrow">REFRESHMENTS</p>
+            <h2 id="cat-drinks" class="menu-category-title">Drinks</h2>
+            <p class="menu-category-desc">
+              Chilled house favourites, vibrant hibiscus infusions and refreshing juices.
+            </p>
+          </div>
+
+          <ul class="menu-items-list">
+            <li class="menu-item">
+              <div class="menu-item-info">
+                <h3 class="menu-item-name">Chapman</h3>
+                <p class="menu-item-desc">Classic Nigerian citrus-and-grenadine cooler served over ice with fresh cucumber and lemon.</p>
+              </div>
+              <span class="menu-item-price">&#8358;2,500</span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item-info">
+                <h3 class="menu-item-name">Zobo</h3>
+                <p class="menu-item-desc">Chilled hibiscus flower drink steeped with pineapple, ginger and cloves.</p>
+              </div>
+              <span class="menu-item-price">&#8358;1,000</span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item-info">
+                <h3 class="menu-item-name">Fresh Orange Juice</h3>
+                <p class="menu-item-desc">Chilled, freshly pressed sweet oranges served without added sugar.</p>
+              </div>
+              <span class="menu-item-price">&#8358;2,000</span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item-info">
+                <h3 class="menu-item-name">Bottled Water</h3>
+                <p class="menu-item-desc">Chilled still spring water.</p>
+              </div>
+              <span class="menu-item-price">&#8358;500</span>
+            </li>
+            <li class="menu-item">
+              <div class="menu-item-info">
+                <h3 class="menu-item-name">Soft Drink</h3>
+                <p class="menu-item-desc">Assorted chilled carbonated beverages.</p>
+              </div>
+              <span class="menu-item-price">&#8358;700</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </div>
+
+    <!-- Reservation CTA -->
+    <section class="section reservation-section" aria-labelledby="menu-reservation-heading">
+      <div class="container reservation-inner">
+        <p class="section-eyebrow section-eyebrow-light">JOIN US AT THE TABLE</p>
+        <h2 id="menu-reservation-heading" class="reservation-title">Ready to Dine With Us?</h2>
+        <p class="reservation-text">
+          Book a table for lunch, dinner or a weekend gathering and enjoy your favourite Nigerian dishes fresh from our kitchen.
+        </p>
+        <a href="reservations.html" class="btn btn-accent">Make a Reservation</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand-wordmark footer-logo" aria-label="Africana — A Taste of Home">
+          <span class="brand-wordmark-name">AFRICANA</span>
+          <span class="brand-wordmark-tagline">A TASTE OF HOME</span>
+        </a>
+        <p class="footer-description">
+          A contemporary Nigerian restaurant celebrating authentic meals, small chops and freshly baked pastries made with care.
+        </p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer Navigation">
+        <h2 class="footer-heading">Explore</h2>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">Our Story</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-nav">
+        <h2 class="footer-heading">Visit and Book</h2>
+        <ul class="footer-links">
+          <li><a href="menu.html">View Full Menu</a></li>
+          <li><a href="reservations.html">Reservations</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p class="copyright">
+        &copy; <span id="current-year">2026</span> Africana Restaurant. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/menu.js"></script>
+</body>
+</html>
